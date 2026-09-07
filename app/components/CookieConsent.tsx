@@ -80,7 +80,7 @@ const CookieConsent = () => {
             {t.cookieConsent.message}
           </p>
           <button
-            className="pressable rounded-full bg-[var(--accent)] px-4 py-2 text-sm font-medium text-[var(--accent-text)] hover:opacity-90"
+            className="pressable px-hover-opacity rounded-full bg-[var(--accent)] px-4 py-2 text-sm font-medium text-[var(--accent-text)]"
             onClick={onClick}
           >
             {t.cookieConsent.accept}

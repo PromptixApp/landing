@@ -150,7 +150,7 @@ export default function PricingSection({
                   label={plan.buttonTitle}
                   className={
                     featured
-                      ? 'w-full bg-white text-black hover:opacity-90'
+                      ? 'w-full bg-white text-black'
                       : 'w-full'
                   }
                 />

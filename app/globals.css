@@ -46,6 +46,13 @@
 @media (prefers-reduced-motion: reduce) {
   .pressable:active {
     transform: none;
+    opacity: 0.8;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .px-hover-opacity:hover {
+    opacity: 0.9;
   }
 }
 
@@ -1581,6 +1588,8 @@ body {
   z-index: 8;
   left: 0;
   top: 0;
+  width: var(--fw);
+  height: var(--fh);
   overflow: hidden;
   pointer-events: none;
   transform-origin: 0 0;
@@ -1589,18 +1598,14 @@ body {
 
 @keyframes px-hero-fly-to {
   from {
-    width: var(--fw);
-    height: var(--fh);
     border-radius: 8px;
-    transform: translate3d(var(--fx), var(--fy), 0);
+    transform: translate3d(var(--fx), var(--fy), 0) scale(1);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
   }
 
   to {
-    width: var(--tw);
-    height: var(--th);
     border-radius: 22.5%;
-    transform: translate3d(var(--tx), var(--ty), 0);
+    transform: translate3d(var(--tx), var(--ty), 0) scale(var(--sx), var(--sy));
     box-shadow:
       0 8px 18px rgba(0, 0, 0, 0.32),
       0 2px 4px rgba(0, 0, 0, 0.18);
@@ -2250,11 +2255,11 @@ html {
 }
 
 .animate-fade-up {
-  animation: fade-up 0.7s ease-out both;
+  animation: fade-up 500ms var(--ease-out) both;
 }
 
 .animate-fade-in {
-  animation: fade-in 0.8s ease-out both;
+  animation: fade-in 500ms var(--ease-out) both;
 }
 
 .animate-delay-1 {

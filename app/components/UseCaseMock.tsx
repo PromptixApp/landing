@@ -190,22 +190,8 @@ export default function UseCaseMock({
       apply({ caret: false, hint: false });
       await wait(180);
       if (cancelled) return;
-      if (kind === 'generate') {
-        apply({
-          text: before,
-          incoming: null,
-          swapping: false,
-          settle: true,
-          caret: false,
-          selected: false,
-        });
-        await wait(48);
-        if (cancelled) return;
-        apply({ settle: false });
-      } else {
-        await crossfadeTo(before, false);
-        if (cancelled) return;
-      }
+      await crossfadeTo(before, false);
+      if (cancelled) return;
       await wait(520);
     }
 

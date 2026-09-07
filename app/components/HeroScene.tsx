@@ -237,6 +237,12 @@ export default function HeroScene({ paused = false }: { paused?: boolean }) {
         '--ty': `${state.fly.to.y}px`,
         '--tw': `${state.fly.to.w}px`,
         '--th': `${state.fly.to.h}px`,
+        '--sx': String(
+          state.fly.from.w === 0 ? 1 : state.fly.to.w / state.fly.from.w,
+        ),
+        '--sy': String(
+          state.fly.from.h === 0 ? 1 : state.fly.to.h / state.fly.from.h,
+        ),
       } as CSSProperties)
     : undefined;
 

@@ -25,7 +25,7 @@ export default function PricingSection({
   showHeading = true,
 }: PricingSectionProps) {
   const { t } = useTranslation();
-  const [period, setPeriod] = useState<BillingPeriod>('yearly');
+  const [period, setPeriod] = useState<BillingPeriod>('monthly');
   const yearly = period === 'yearly';
 
   return (

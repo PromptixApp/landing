@@ -23,12 +23,6 @@ export default function SiteFooter() {
           </div>
 
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-[var(--muted)]">
-            <Link
-              href={`${localePath(locale, '/')}#prompt-as-app`}
-              className="hover:text-[var(--foreground)]"
-            >
-              {t.footer.promptAsApp}
-            </Link>
             <a
               href="https://apps.promptix.app"
               className="hover:text-[var(--foreground)]"

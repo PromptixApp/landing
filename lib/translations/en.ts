@@ -279,7 +279,6 @@ export const en = {
     personalDataPolicy: "Политика обработки персональных данных",
     termsOfService: "Terms of service",
     privacy: "Privacy",
-    promptAsApp: "Prompt as App",
     promptApps: "Prompt Apps",
     pricing: "Pricing",
     faq: "FAQ",
@@ -301,65 +300,75 @@ export const en = {
     title: "Terms of Service",
     metaTitle: "Promptix – Terms of service",
     metaDescription:
-      "Terms of Service for Promptix — the macOS app that runs AI on selected text via a hotkey. License, usage rules, and liability.",
+      "Terms of Service for Promptix — the macOS app, websites, and Prompt Apps catalog. License, user-published prompts, and liability.",
     backToHome: "Back to Home",
-    lastUpdated: "Last updated: August 2026",
+    lastUpdated: "Last updated: September 2026",
     content: {
       intro:
-        "Promptix is a software service that allows users to select text and invoke predefined prompts via keyboard shortcuts on desktop and mobile devices. You can also save a prompt as a standalone Mac application (“Prompt as App”) and run it independently from Applications, Spotlight, Launchpad, or the Dock. These Terms of Service (“Terms”) govern your access to and use of Promptix and any related software or documentation. By using Promptix, you acknowledge that you have read and understood these Terms and agree to be bound by them.",
+        "Promptix is a software service and related websites. The macOS app runs AI on selected text via a keyboard shortcut, or as a standalone Mac application (“Prompt as App”). The website apps.promptix.app is a web cabinet and public catalog where you can browse, run, save, and publish Prompt Apps. These Terms of Service (“Terms”) govern your access to and use of the Promptix application, the websites promptix.app and apps.promptix.app, and any related software or documentation (together, the “Service”). By using the Service, you acknowledge that you have read and understood these Terms and agree to be bound by them.",
       sections: [
         {
           title: "1. Introduction",
           content:
-            "Promptix is a software service that allows users to select text and invoke predefined prompts via keyboard shortcuts on desktop and mobile devices. You can also save a prompt as a standalone Mac application (“Prompt as App”) and run it independently from Applications, Spotlight, Launchpad, or the Dock. These Terms of Service (“Terms”) govern your access to and use of Promptix and any related software or documentation. By using Promptix, you acknowledge that you have read and understood these Terms and agree to be bound by them.",
+            "Promptix is a software service and related websites. The macOS app runs AI on selected text via a keyboard shortcut, or as a standalone Mac application (“Prompt as App”). The website apps.promptix.app is a web cabinet and public catalog where you can browse, run, save, and publish Prompt Apps. These Terms of Service (“Terms”) govern your access to and use of the Promptix application, the websites promptix.app and apps.promptix.app, and any related software or documentation (together, the “Service”). By using the Service, you acknowledge that you have read and understood these Terms and agree to be bound by them.",
         },
         {
           title: "2. Acceptance of Terms",
           content:
-            "By installing, accessing or using Promptix in any way, you accept and agree to comply with these Terms. If you do not agree with any part of these Terms, you must immediately discontinue use of Promptix. You represent and warrant that you are of the age of majority in your jurisdiction and have the legal capacity to enter into these Terms. Promptix is provided by an individual developer, not a corporate entity, and references to “we,” “us,” or “our” in these Terms refer to the developer of Promptix.",
+            "By installing, accessing, or using the Service in any way — including the macOS app, promptix.app, or apps.promptix.app — you accept and agree to comply with these Terms. If you do not agree with any part of these Terms, you must immediately discontinue use of the Service. You represent and warrant that you are of the age of majority in your jurisdiction and have the legal capacity to enter into these Terms. Promptix is provided by an individual developer, not a corporate entity, and references to “we,” “us,” or “our” in these Terms refer to the developer of Promptix.",
         },
         {
           title: "3. Description of the Service",
           content:
-            "Promptix provides functionality to interact with selected text through user-configured prompts and hotkeys. You can also save a prompt as a standalone Mac application (“Prompt as App”) and run it independently from Applications, Spotlight, Launchpad, or the Dock. It is designed to run on various operating systems and devices, and it may integrate with third-party APIs (for example, AI or web services) to perform certain functions or retrieve content. The developer does not control third-party services or APIs; therefore, any data transmitted or received via those services is subject to the terms, availability, and privacy policies of the respective third parties. We do not guarantee the accuracy, completeness, or availability of any third-party content. The features and interface of Promptix may change over time and can be updated at the developer’s discretion.",
+            "Promptix provides a macOS application that interacts with selected text through user-configured prompts and hotkeys. You can also save a prompt as a standalone Mac application (“Prompt as App”) and run it from Applications, Spotlight, Launchpad, or the Dock. The website apps.promptix.app is a web cabinet and catalog of Prompt Apps — named AI actions that include a title, a short description, an author, a prompt, and optional fields. On that site you may browse public listings, run a Prompt App in the browser, save apps to your Library, create and publish your own Prompt Apps, share them, and install them into the Promptix app. The Service may integrate with third-party APIs, including AI providers and authentication services. The developer does not control third-party services; data transmitted through them is subject to their terms and privacy policies. We do not guarantee the accuracy, completeness, or availability of third-party content or of Prompt Apps published by other users. Features and interfaces may change over time.",
         },
         {
-          title: "4. License to Use",
+          title: "4. Accounts",
           content:
-            "Subject to your compliance with these Terms, Promptix grants you a limited, non-exclusive, non-transferable, revocable license to install and use the software on devices that you own or control. This license is for your personal or internal use only and does not permit distribution, rental, sublicensing or resale of the Service. You may not alter, adapt, translate or create derivative works based on Promptix, or otherwise remove any proprietary notices or restrictions. All rights not expressly granted are reserved by the developer.",
+            "Some catalog features require an account: saving Prompt Apps to your Library, publishing your own Prompt Apps, and running a Prompt App in the browser. You may sign in through third-party authentication providers (currently Google, GitHub, and Yandex). You are responsible for activity on your account and must not impersonate another person or misrepresent your affiliation. We may suspend or close an account if you breach these Terms.",
         },
         {
-          title: "5. Intellectual Property",
+          title: "5. User Content and Prompt Apps",
           content:
-            "All intellectual property rights in Promptix and its content (including software, code, graphics, user interfaces, and documentation) are owned by us or our licensors. No rights to the Service or its contents are transferred to you except for the limited license expressly granted above. You agree not to copy, modify, distribute, publicly display, or create derivative works of any part of Promptix or its content without our prior written consent. “Promptix” and related logos are trademarks of the developer, and no license to use them is granted under these Terms.",
+            "You retain ownership of the Prompt Apps and other content you create. Prompt Apps are private by default. A Prompt App becomes public only if you turn on publication in its settings. If you publish a Prompt App, you grant Promptix a worldwide, non-exclusive, royalty-free license to host, display, distribute, and allow others to view, save, install, and run that Prompt App as part of the Service. Public listings are visible to anyone. You represent that you have the rights to publish the content and that it is lawful. You must not publish content that is illegal, infringing, deceptive, harmful, or that contains others’ confidential information. We may remove, hide, or refuse listings at our discretion, including for legal, safety, or quality reasons. Prompt Apps published by other users are their content; we do not endorse them and are not responsible for their prompts, descriptions, or results.",
         },
         {
-          title: "6. User Restrictions and Responsibilities",
+          title: "6. License to Use",
           content:
-            "You agree to use Promptix only for lawful purposes and in compliance with these Terms. In particular, you must not: engage in any unlawful activity; attempt to reverse engineer or tamper with the Service; upload or distribute malware; interfere with the integrity or performance of Promptix; use Promptix to scrape data or create a competing product; or export/use the Service in violation of export control laws. You are responsible for all activity on your devices and accounts that use Promptix. You agree to indemnify and hold us harmless from any claims arising out of your misuse of the Service or your violation of these Terms.",
+            "Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to install and use the Promptix software on devices that you own or control, and to access the websites for their intended purpose. This license is for your personal or internal use. It does not permit you to distribute, rent, sublicense, or resell the software, or to scrape the catalog to build a competing product. Publishing and sharing Prompt Apps through the catalog is allowed as described in these Terms. You may not alter, adapt, translate, or create derivative works based on the Promptix software, or remove proprietary notices. All rights not expressly granted are reserved by the developer.",
         },
         {
-          title: "7. Limitation of Liability and Disclaimers",
+          title: "7. Intellectual Property",
           content:
-            "Promptix is provided “AS IS” and “AS AVAILABLE”, without any warranties of any kind, whether express or implied. We expressly disclaim all warranties, including any implied warranties of merchantability, fitness for a particular purpose, non-infringement, and any warranties arising from course of dealing or usage. To the fullest extent permitted by law, neither the developer nor anyone else involved in creating or delivering Promptix shall be liable for any damages of any kind arising out of or related to these Terms or your use of the Service.",
+            "All intellectual property rights in the Promptix software, websites, branding, and documentation are owned by us or our licensors. No rights to the Service are transferred to you except for the limited license expressly granted above. “Promptix” and related logos are trademarks of the developer, and no license to use them is granted under these Terms. Your Prompt Apps remain yours, subject to the license you grant us when you publish them. You may use other users’ published Prompt Apps through the Service (browse, run, save, install) and not as a standalone redistribution outside Promptix unless the author clearly permits it.",
         },
         {
-          title: "8. Termination",
+          title: "8. User Restrictions and Responsibilities",
           content:
-            "We reserve the right to suspend or terminate your access to Promptix at any time, with or without notice, if you breach these Terms or use the Service in an unlawful manner. Upon termination of the license, you must cease all use of the Service and delete all copies of the software from your devices.",
+            "You agree to use the Service only for lawful purposes and in compliance with these Terms. In particular, you must not: engage in any unlawful activity; publish or share illegal, infringing, or harmful Prompt Apps; impersonate another author; attempt to reverse engineer or tamper with the Service; upload or distribute malware; interfere with the integrity or performance of Promptix; scrape the catalog or use the Service to create a competing product; or export or use the Service in violation of export control laws. You are responsible for all activity on your devices and accounts. You agree to indemnify and hold us harmless from any claims arising out of your content, your misuse of the Service, or your violation of these Terms.",
         },
         {
-          title: "9. Changes to the Terms",
+          title: "9. Limitation of Liability and Disclaimers",
           content:
-            "We may modify or update these Terms at any time by posting the revised version in the Service or on our website. The date of the last revision will be indicated at the top of these Terms. Your continued use of Promptix following any changes constitutes acceptance of the new Terms.",
+            "The Service is provided “AS IS” and “AS AVAILABLE”, without any warranties of any kind, whether express or implied. This includes AI-generated results and Prompt Apps published by other users. We expressly disclaim all warranties, including any implied warranties of merchantability, fitness for a particular purpose, non-infringement, and any warranties arising from course of dealing or usage. To the fullest extent permitted by law, neither the developer nor anyone else involved in creating or delivering Promptix shall be liable for any damages of any kind arising out of or related to these Terms or your use of the Service.",
         },
         {
-          title: "10. Governing Law",
+          title: "10. Termination",
           content:
-            "These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which the developer is located, without regard to its conflict of law provisions. Any dispute arising from or relating to these Terms or your use of Promptix shall be subject to the exclusive jurisdiction of the courts in that jurisdiction.",
+            "We reserve the right to suspend or terminate your access to the Service, close your account, or remove published Prompt Apps at any time, with or without notice, if you breach these Terms or use the Service in an unlawful manner. You may unpublish a Prompt App in its settings. If you delete your account, all of your Prompt Apps are unpublished. Upon termination, you must cease all use of the Service and delete all copies of the software from your devices.",
         },
         {
-          title: "11. Contact Information",
+          title: "11. Changes to the Terms",
+          content:
+            "We may modify or update these Terms at any time by posting the revised version in the Service or on our websites. The date of the last revision will be indicated at the top of these Terms. Your continued use of the Service following any changes constitutes acceptance of the new Terms.",
+        },
+        {
+          title: "12. Governing Law",
+          content:
+            "These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which the developer is located, without regard to its conflict of law provisions. Any dispute arising from or relating to these Terms or your use of the Service shall be subject to the exclusive jurisdiction of the courts in that jurisdiction.",
+        },
+        {
+          title: "13. Contact Information",
           content:
             "If you have any questions or concerns about these Terms, or need to contact the developer, you may reach out via the contact information provided in the Promptix app or on the official website. E-mail: admin@promptix.app",
         },
@@ -371,36 +380,41 @@ export const en = {
     title: "Privacy",
     metaTitle: "Promptix – Privacy",
     metaDescription:
-      "Privacy Policy for Promptix: what data we collect, how AI requests are handled, API keys, and your rights.",
+      "Privacy Policy for Promptix: the macOS app, websites, and Prompt Apps catalog — what we collect, how AI requests are handled, and your rights.",
     backToHome: "Back to Home",
-    lastUpdated: "Last updated: August 2026",
+    lastUpdated: "Last updated: September 2026",
     intro:
-      "Promptix (“we”, “our”, “us”) values your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use the Promptix application (“App”) and related services.",
+      "Promptix (“we”, “our”, “us”) values your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use the Promptix application (“App”), the websites promptix.app and apps.promptix.app, and related services.",
     sections: [
       {
         title: "1. Information We Collect",
         content:
-          "User-Provided Information: User Content (text you select, type, or paste for processing, including in Prompt-as-App windows); Account Information (email address and name — we do not collect your password or authentication tokens from providers); Payment Information (processed by Stripe and, where available, local payment providers; we receive limited transaction metadata). Automatically Collected Information: device type, OS version, interface language; usage statistics and error logs; truncated IP address for security and rate-limiting.",
+          "User-Provided Information: User Content (text you select, type, or paste to run a prompt in the App, in Prompt-as-App windows, or in the browser on apps.promptix.app — we do not keep a run history); Prompt Apps you create (title, description, prompt text, optional fields; private by default); Published Prompt Apps (the same fields plus author name, shown in the public catalog only after you turn on publication in settings); Library saves (Prompt Apps you store in your account); Account Information (email address and name received from the sign-in provider — we do not collect your password); Payment Information (processed by Stripe and, where available, local payment providers; we receive limited transaction metadata). Automatically Collected Information: device type, OS version, interface language; usage statistics and error logs; truncated IP address for security and rate-limiting; cookies and similar data needed to keep you signed in on the websites.",
+      },
+      {
+        title: "2. Cookies, Accounts, and API Keys",
+        content:
+          "On the websites we use cookies and similar technologies to maintain a signed-in session, especially on apps.promptix.app. You may sign in with Google, GitHub, or Yandex; those providers share the account details they are configured to send, typically an email address and name. In the macOS app, API keys you add for AI providers are stored on your device and are not collected by us. We do not sell personal data.",
       },
       {
         title: "3. How We Use Information",
         content:
-          "Provide, operate, and maintain the App; process and return prompt results; diagnose and fix errors; improve functionality and analyze usage trends; manage user accounts and authentication; process payments and manage subscriptions.",
+          "Provide, operate, and maintain the App and websites; process and return prompt results, including when you run a Prompt App in the browser; host the public catalog and display published Prompt Apps; manage your Library; diagnose and fix errors; improve functionality and analyze usage trends; manage accounts and authentication; process payments and subscriptions; and prevent abuse.",
       },
       {
         title: "4. Legal Bases (GDPR)",
         content:
-          "Performance of a contract: providing and maintaining the App. Legitimate interests: maintaining service security and improving user experience. Consent: optional features or communications, if implemented.",
+          "Performance of a contract: providing and maintaining the App, websites, catalog, and account features. Legitimate interests: maintaining service security and improving user experience. Consent: optional features or communications, if implemented. A Prompt App stays private until you make it public in its settings.",
       },
       {
         title: "5. Data Retention",
         content:
-          "User Content: not stored unless optional history or logging features are explicitly enabled. Logs & analytics: retained for up to 12 months unless required longer for debugging or compliance. Account Information: retained while your account remains active, and deleted upon request or account closure.",
+          "We do not keep a history of prompt runs. User Content submitted to run a prompt is used to return a result and is not stored as a run log. Prompt Apps you create are stored in your account and are private by default. A Prompt App appears in the public catalog only after you turn on publication in its settings, and stays there until you turn publication off or delete the Prompt App. If you delete your account, all of your Prompt Apps are unpublished. Logs and analytics are retained for up to 12 months unless required longer for debugging or compliance. Account Information is retained while your account remains active, and deleted upon request or account closure.",
       },
       {
         title: "6. Sharing & Disclosure",
         content:
-          "We share data only with: third-party AI providers (e.g., OpenAI) to process User Content; Stripe and, where available, local payment providers for secure payment processing; privacy-focused analytics providers (e.g., Plausible) for aggregated metrics; OAuth providers (Google, Apple, GitHub, etc.) for authentication. All third parties are required to adhere to applicable data protection laws (e.g., GDPR).",
+          "We share data with: third-party AI providers (e.g., OpenAI) to process User Content when you run a prompt; Stripe and, where available, local payment providers for payment processing; privacy-focused analytics providers (e.g., Plausible) for aggregated metrics; OAuth providers (Google, GitHub, Yandex, and, where available, Apple) for authentication. Private Prompt Apps are not shown in the catalog. If you make a Prompt App public in its settings, its title, description, author name, and prompt become visible to anyone. All service providers are required to adhere to applicable data protection laws (e.g., GDPR).",
       },
       {
         title: "7. International Transfers",
@@ -410,12 +424,12 @@ export const en = {
       {
         title: "8. Your Rights",
         content:
-          "Depending on your jurisdiction, you may have rights including access, correction, deletion, or export of your personal data. Contact us at admin@promptix.app to exercise your rights.",
+          "Depending on your jurisdiction, you may have rights including access, correction, deletion, or export of your personal data. You can unpublish a Prompt App in its settings or delete it. Deleting your account unpublishes all of your Prompt Apps. Contact us at admin@promptix.app to exercise your rights.",
       },
       {
         title: "9. Security",
         content:
-          "We implement industry-standard security measures to protect your information, including encrypted connections and secure data handling practices.",
+          "We implement industry-standard security measures to protect your information, including encrypted connections and secure data handling practices. Do not publish confidential or personal information in a public Prompt App.",
       },
       {
         title: "10. Children",
@@ -425,7 +439,7 @@ export const en = {
       {
         title: "11. Changes to This Policy",
         content:
-          "We may update this Privacy Policy from time to time. If changes are material, we will notify you via the App or our website. E-mail: admin@promptix.app",
+          "We may update this Privacy Policy from time to time. If changes are material, we will notify you via the App or our websites. E-mail: admin@promptix.app",
       },
     ],
   },
@@ -435,9 +449,9 @@ export const en = {
     metaTitle: "Promptix – Personal Data Processing Policy",
     metaDescription:
       "How Promptix processes personal data under Russian Federal Law 152-FZ: operator details, categories, purposes, and user rights.",
-    lastUpdated: "Last updated: August 2026",
+    lastUpdated: "Last updated: September 2026",
     intro:
-      "This Personal Data Processing Policy (the “Policy”) defines the procedure for processing and protecting personal data of users of the Promptix application and website promptix.app. The Policy is prepared in accordance with Federal Law No. 152-FZ “On Personal Data”.",
+      "This Personal Data Processing Policy (the “Policy”) defines the procedure for processing and protecting personal data of users of the Promptix application and the websites promptix.app and apps.promptix.app. The Policy is prepared in accordance with Federal Law No. 152-FZ “On Personal Data”.",
     sections: [
       {
         title: "1. Operator",
@@ -447,17 +461,17 @@ export const en = {
       {
         title: "2. Scope",
         content:
-          "This Policy applies to all personal data that the Operator may obtain from individuals when they use the Promptix application, the website promptix.app, and related services (together, the “Services”).",
+          "This Policy applies to all personal data that the Operator may obtain from individuals when they use the Promptix application, the websites promptix.app and apps.promptix.app (including the web cabinet and Prompt Apps catalog), and related services (together, the “Services”).",
       },
       {
         title: "3. Categories of personal data",
         content:
-          "The Operator may process: account data (e-mail address, name); user content submitted for AI processing (text you select, type, or paste, including in Prompt-as-App windows); payment metadata received from payment providers (Stripe and, where available, local payment providers); technical data (device type, OS version, interface language, truncated IP address, usage statistics, and error logs).",
+          "The Operator may process: account data (e-mail address, name received from a sign-in provider); Prompt Apps created by the user (title, description, prompt text, optional fields; private by default); published Prompt Apps (the same fields plus the author name shown in the catalog after the user turns on publication in settings); Library saves; user content submitted for AI processing (text you select, type, or paste in the App, in Prompt-as-App windows, or in the browser — no run history is kept); payment metadata received from payment providers (Stripe and, where available, local payment providers); technical data (device type, OS version, interface language, truncated IP address, usage statistics, error logs, and cookies needed to keep you signed in).",
       },
       {
         title: "4. Purposes of processing",
         content:
-          "Personal data is processed to: provide and maintain the Services; process user requests and return prompt results; authenticate users and manage accounts; process payments and subscriptions; ensure security and prevent abuse; diagnose errors; and improve the Services.",
+          "Personal data is processed to: provide and maintain the Services; process user requests and return prompt results, including when a Prompt App is run in the browser; host the public catalog and display published Prompt Apps; manage the user’s Library; authenticate users and manage accounts; process payments and subscriptions; ensure security and prevent abuse; diagnose errors; and improve the Services.",
       },
       {
         title: "5. Legal grounds",
@@ -467,17 +481,17 @@ export const en = {
       {
         title: "6. Processing and storage",
         content:
-          "Personal data is processed using automated and non-automated means. User content is not stored unless optional history or logging features are explicitly enabled. Logs and analytics are retained for up to 12 months unless a longer period is required for security or legal compliance. Account data is retained while the account is active and deleted upon request or account closure.",
+          "Personal data is processed using automated and non-automated means. No run history is kept: user content submitted to run a prompt is used to return a result and is not stored as a run log. Prompt Apps are stored in the user’s account and are private by default. A Prompt App appears in the public catalog only after the user turns on publication in its settings. If the account is deleted, all of the user’s Prompt Apps are unpublished. Logs and analytics are retained for up to 12 months unless a longer period is required for security or legal compliance. Account data is retained while the account is active and deleted upon request or account closure.",
       },
       {
         title: "7. Third parties and transfers",
         content:
-          "Personal data may be disclosed to: AI providers (e.g., OpenAI) to process user content; Stripe and, where available, local payment providers for payment processing; privacy-focused analytics providers (e.g., Plausible); and OAuth providers (Google, Apple, GitHub, etc.) for authentication. Data may be transferred outside the Russian Federation where necessary to provide the Services, subject to applicable safeguards.",
+          "Personal data may be disclosed to: AI providers (e.g., OpenAI) to process user content; Stripe and, where available, local payment providers for payment processing; privacy-focused analytics providers (e.g., Plausible); and OAuth providers (Google, GitHub, Yandex, and, where available, Apple) for authentication. Private Prompt Apps are not shown in the catalog. If the user makes a Prompt App public in its settings, it becomes visible to anyone. Data may be transferred outside the Russian Federation where necessary to provide the Services, subject to applicable safeguards.",
       },
       {
         title: "8. Data subject rights",
         content:
-          "You may request access to, correction, or deletion of your personal data, withdraw consent, and receive information about processing. To exercise your rights, contact admin@promptix.app. The Operator will respond within the time limits set by applicable law.",
+          "You may request access to, correction, or deletion of your personal data, withdraw consent, and receive information about processing. You can unpublish a Prompt App in its settings. Deleting your account unpublishes all of your Prompt Apps. To exercise your rights, contact admin@promptix.app. The Operator will respond within the time limits set by applicable law.",
       },
       {
         title: "9. Security measures",

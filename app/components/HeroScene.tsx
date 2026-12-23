@@ -18,7 +18,7 @@ import { SfTextformat } from './sf-symbols';
 const ACTIVE_INDEX = 3;
 const APP_COLOR = '#bf5af2';
 
-type FlyRect = { x: number; y: number; w: number; h: number };
+type Flight = { dx: number; dy: number; width: number; height: number };
 
 type SceneState = {
   text: string;
@@ -28,7 +28,7 @@ type SceneState = {
   activeIndex: number;
   recede: boolean;
   dock: boolean;
-  fly: { from: FlyRect; to: FlyRect } | null;
+  fly: Flight | null;
   appWin: boolean;
 };
 
@@ -43,12 +43,13 @@ const idle: Omit<SceneState, 'text'> = {
   appWin: false,
 };
 
-function rectIn(scene: DOMRect, el: DOMRect): FlyRect {
+// Animate from the selected row to the icon's natural position in the Dock.
+function flightFrom(row: DOMRect, slot: DOMRect): Flight {
   return {
-    x: el.left - scene.left,
-    y: el.top - scene.top,
-    w: el.width,
-    h: el.height,
+    dx: row.left - slot.left + (row.width - slot.width) / 2,
+    dy: row.top - slot.top + (row.height - slot.height) / 2,
+    width: row.width,
+    height: row.height,
   };
 }
 
@@ -171,29 +172,14 @@ export default function HeroScene({ paused = false }: { paused?: boolean }) {
       const root = sceneRef.current;
       const item = root?.querySelector('[data-hero-item][data-active]');
       const slot = slotRef.current;
-      if (root && item && slot) {
-        apply({
-          fly: {
-            from: rectIn(
-              root.getBoundingClientRect(),
-              item.getBoundingClientRect(),
-            ),
-            to: rectIn(
-              root.getBoundingClientRect(),
-              slot.getBoundingClientRect(),
-            ),
-          },
-          overlay: false,
-          recede: true,
-          dock: true,
-        });
-      } else {
-        apply({
-          overlay: false,
-          recede: true,
-          dock: true,
-        });
-      }
+      apply({
+        fly: item && slot
+          ? flightFrom(item.getBoundingClientRect(), slot.getBoundingClientRect())
+          : null,
+        overlay: false,
+        recede: true,
+        dock: true,
+      });
       await wait(480);
       if (cancelled) return;
       apply({ appWin: true });
@@ -229,20 +215,10 @@ export default function HeroScene({ paused = false }: { paused?: boolean }) {
   const promptName = scene.prompts[ACTIVE_INDEX];
   const flyStyle = state.fly
     ? ({
-        '--fx': `${state.fly.from.x}px`,
-        '--fy': `${state.fly.from.y}px`,
-        '--fw': `${state.fly.from.w}px`,
-        '--fh': `${state.fly.from.h}px`,
-        '--tx': `${state.fly.to.x}px`,
-        '--ty': `${state.fly.to.y}px`,
-        '--tw': `${state.fly.to.w}px`,
-        '--th': `${state.fly.to.h}px`,
-        '--sx': String(
-          state.fly.from.w === 0 ? 1 : state.fly.to.w / state.fly.from.w,
-        ),
-        '--sy': String(
-          state.fly.from.h === 0 ? 1 : state.fly.to.h / state.fly.from.h,
-        ),
+        '--from-x': `${state.fly.dx}px`,
+        '--from-y': `${state.fly.dy}px`,
+        '--row-width': `${state.fly.width}px`,
+        '--row-height': `${state.fly.height}px`,
       } as CSSProperties)
     : undefined;
 
@@ -337,29 +313,20 @@ export default function HeroScene({ paused = false }: { paused?: boolean }) {
       <div className="px-hero-dock" data-open={state.dock || undefined}>
         <DockGlyph src={assetPath('/media/apps/messages.png')} />
         <div ref={slotRef} className="px-hero-dock-slot">
-          {state.appWin && !state.fly ? (
+          <div className={state.fly ? 'px-hero-fly' : undefined} style={flyStyle}>
+            {state.fly && (
+              <div className="px-hero-fly-row">
+                <span className="px-hero-fly-name">{promptName}</span>
+                <span className="px-hero-fly-model">{scene.model}</span>
+              </div>
+            )}
             <DockGlyph color={APP_COLOR}>
               <SfTextformat />
             </DockGlyph>
-          ) : null}
+          </div>
         </div>
         <DockGlyph src={assetPath('/media/apps/app-store.png')} />
       </div>
-
-      {state.fly ? (
-        <div
-          className="px-hero-fly"
-          style={flyStyle}
-        >
-          <div className="px-hero-fly-face px-hero-fly-face--row">
-            <span className="px-hero-fly-name">{promptName}</span>
-            <span className="px-hero-fly-model">{scene.model}</span>
-          </div>
-          <div className="px-hero-fly-face px-hero-fly-face--icon">
-            <SfTextformat />
-          </div>
-        </div>
-      ) : null}
 
       <div
         className="px-hero-appwin"

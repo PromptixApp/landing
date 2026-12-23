@@ -11,6 +11,7 @@ import ClientOnly from './ClientOnly';
 type Section = {
   title: string;
   content: string;
+  link?: { href: string; label: string };
 };
 
 type LegalPageProps = {
@@ -55,9 +56,19 @@ export default function LegalPage({
           {sections.map((section) => (
             <section key={section.title}>
               <h2 className="text-xl font-semibold">{section.title}</h2>
-              <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">
-                {section.content}
-              </p>
+              {section.content.split('\n\n').map((paragraph, index) => (
+                <p key={index} className="mt-3 text-sm leading-relaxed text-[var(--muted)]">
+                  {paragraph}
+                </p>
+              ))}
+              {section.link && (
+                <a
+                  href={section.link.href}
+                  className="mt-3 inline-block text-sm underline underline-offset-4"
+                >
+                  {section.link.label}
+                </a>
+              )}
             </section>
           ))}
         </div>

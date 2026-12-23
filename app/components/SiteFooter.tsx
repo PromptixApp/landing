@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
+import { openCookieSettings } from '@/lib/cookie-consent';
 import { useTranslation } from '@/lib/i18n';
 import { assetPath, localePath } from '@/lib/paths';
 
@@ -53,6 +54,13 @@ export default function SiteFooter() {
             >
               {t.footer.privacy}
             </Link>
+            <button
+              type="button"
+              className="hover:text-[var(--foreground)]"
+              onClick={openCookieSettings}
+            >
+              {t.cookieConsent.settings}
+            </button>
             <a
               href="https://x.com/PromptixApp"
               target="_blank"

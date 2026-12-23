@@ -1,3 +1,24 @@
+const macAnalytics = {
+  content:
+    "Google Analytics for Firebase (Firebase Analytics) starts when you open Promptix for macOS. We use it to learn which features people use and where errors occur.\n\n" +
+    "For example, the app reports whether a request succeeded, whether you copied a response, used voice input or started a subscription. Events may include a catalog template ID, the number of search results and the billing interval.\n\n" +
+    "Google associates events with an app instance ID, collects device information and app and OS versions, and may estimate your location from your IP address. The Mac app disables collection of the advertising identifier (IDFA) and vendor identifier (IDFV) as well as ad personalization.\n\n" +
+    "We do not send prompt text, selected or entered text, responses, audio, search terms, API keys, your name, email address, account ID or payment details to Firebase Analytics.",
+  link: {
+    href: "https://support.google.com/analytics/answer/11593727?hl=en",
+    label: "What Google Analytics collects",
+  },
+};
+
+const websiteAnalytics =
+  "On promptix.app we enable analytics and advertising pixels after you accept cookies. We use Google Analytics and Yandex Metrica to measure visits. Yandex Metrica’s Session Replay can record interactions such as clicks and scrolling. We use Google Ads and the X pixel to measure ad performance, including clicks on the download button. You can change your choice under Cookie settings at the bottom of the page.\n\n" +
+  "On apps.promptix.app we enable Google Analytics with your consent. Catalog events may include the page URL, search terms, Prompt App ID and, if you are signed in, your account ID. You can change your choice in the catalog’s cookie settings.";
+
+const analyticsRetentionLink = {
+  href: "https://support.google.com/analytics/answer/7667196?hl=en",
+  label: "How Google Analytics data retention settings work",
+};
+
 export const en = {
   meta: {
     title: "Promptix — Turn prompts into apps",
@@ -229,11 +250,12 @@ export const en = {
       {
         question: "How does Promptix work?",
         answer:
-          "Select text in any app, press a hotkey, pick an action. Or open a Prompt as App from Applications, Spotlight, or the Dock. Use Promptix models or your own API key. Only the text you select is sent.",
+          "Select text in any app, press a hotkey, pick an action. Or open a Prompt as App from Applications, Spotlight, or the Dock. Use Promptix models or your own API key.",
       },
       {
-        question: "Is Promptix secure?",
-        answer: "We send only the text you choose to process. Nothing else.",
+        question: "What data does Promptix send?",
+        answer:
+          "The model you choose processes your prompt and input. The Mac app also sends usage events to Firebase Analytics, such as running a prompt or copying a response. These events exclude your prompt, input, responses, and API keys.",
       },
       {
         question: "Can I use my own API keys from different AI services?",
@@ -292,8 +314,10 @@ export const en = {
   },
 
   cookieConsent: {
-    message: "We use cookies.",
-    accept: "Ok",
+    message: "Allow cookies for analytics and ad measurement?",
+    settings: "Cookie settings",
+    accept: "Accept",
+    reject: "Decline",
   },
 
   terms: {
@@ -382,14 +406,22 @@ export const en = {
     metaDescription:
       "Privacy Policy for Promptix: the macOS app, websites, and Prompt Apps catalog — what we collect, how AI requests are handled, and your rights.",
     backToHome: "Back to Home",
-    lastUpdated: "Last updated: September 2026",
+    lastUpdated: "Last updated: December 2026",
     intro:
       "Promptix (“we”, “our”, “us”) values your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use the Promptix application (“App”), the websites promptix.app and apps.promptix.app, and related services.",
     sections: [
       {
         title: "1. Information We Collect",
         content:
-          "User-Provided Information: User Content (text you select, type, or paste to run a prompt in the App, in Prompt-as-App windows, or in the browser on apps.promptix.app — we do not keep a run history); Prompt Apps you create (title, description, prompt text, optional fields; private by default); Published Prompt Apps (the same fields plus author name, shown in the public catalog only after you turn on publication in settings); Library saves (Prompt Apps you store in your account); Account Information (email address and name received from the sign-in provider — we do not collect your password); Payment Information (processed by Stripe and, where available, local payment providers; we receive limited transaction metadata). Automatically Collected Information: device type, OS version, interface language; usage statistics and error logs; truncated IP address for security and rate-limiting; cookies and similar data needed to keep you signed in on the websites.",
+          "User-Provided Information: User Content (text you select, type, or paste to run a prompt in the App, in Prompt-as-App windows, or in the browser on apps.promptix.app); Prompt Apps you create (title, description, prompt text, optional fields; private by default); Published Prompt Apps (the same fields plus author name, shown in the public catalog only after you turn on publication in settings); Library saves (Prompt Apps you store in your account); Account Information (email address and name received from the sign-in provider — we do not collect your password); Payment Information (processed by Stripe and, where available, local payment providers; we receive limited transaction metadata). Automatically Collected Information: device type, OS version, interface language; usage statistics and error logs; truncated IP address for security and rate-limiting; cookies for sign-in, analytics, and ad measurement.",
+      },
+      {
+        title: "1.1. Analytics in the macOS App",
+        ...macAnalytics,
+      },
+      {
+        title: "1.2. Website Analytics and Advertising",
+        content: websiteAnalytics,
       },
       {
         title: "2. Cookies, Accounts, and API Keys",
@@ -399,22 +431,23 @@ export const en = {
       {
         title: "3. How We Use Information",
         content:
-          "Provide, operate, and maintain the App and websites; process and return prompt results, including when you run a Prompt App in the browser; host the public catalog and display published Prompt Apps; manage your Library; diagnose and fix errors; improve functionality and analyze usage trends; manage accounts and authentication; process payments and subscriptions; and prevent abuse.",
+          "Provide, operate, and maintain the App and websites; process and return prompt results, including when you run a Prompt App in the browser; host the public catalog and display published Prompt Apps; manage your Library; diagnose and fix errors; improve functionality, analyze usage trends, and measure ad performance on the website; manage accounts and authentication; process payments and subscriptions; and prevent abuse.",
       },
       {
         title: "4. Legal Bases (GDPR)",
         content:
-          "Performance of a contract: providing and maintaining the App, websites, catalog, and account features. Legitimate interests: maintaining service security and improving user experience. Consent: optional features or communications, if implemented. A Prompt App stays private until you make it public in its settings.",
+          "Performance of a contract: providing and maintaining the App, websites, catalog, and account features. Legitimate interests: maintaining service security and improving user experience. With your consent we enable analytics and advertising pixels on promptix.app and analytics on apps.promptix.app. A Prompt App stays private until you make it public in its settings.",
       },
       {
         title: "5. Data Retention",
         content:
-          "We do not keep a history of prompt runs. User Content submitted to run a prompt is used to return a result and is not stored as a run log. Prompt Apps you create are stored in your account and are private by default. A Prompt App appears in the public catalog only after you turn on publication in its settings, and stays there until you turn publication off or delete the Prompt App. If you delete your account, all of your Prompt Apps are unpublished. Logs and analytics are retained for up to 12 months unless required longer for debugging or compliance. Account Information is retained while your account remains active, and deleted upon request or account closure.",
+          "We process your request to generate a response. We do not keep a history of the contents of your requests or responses. Prompt Apps you create are stored in your account and are private by default. A Prompt App appears in the public catalog only after you turn on publication in its settings, and stays there until you turn publication off or delete the Prompt App. If you delete your account, all of your Prompt Apps are unpublished.\n\nPromptix logs are retained for up to 12 months unless required longer for debugging or compliance.\n\nThe settings for each Google Analytics 4 (GA4) property determine how long individual events, including Firebase Analytics events, are retained. This period does not apply to standard aggregated reports.\n\nAccount Information is retained while your account remains active, and deleted upon request or account closure.",
+        link: analyticsRetentionLink,
       },
       {
         title: "6. Sharing & Disclosure",
         content:
-          "We share data with: third-party AI providers (e.g., OpenAI) to process User Content when you run a prompt; Stripe and, where available, local payment providers for payment processing; privacy-focused analytics providers (e.g., Plausible) for aggregated metrics; OAuth providers (Google, GitHub, Yandex, and, where available, Apple) for authentication. Private Prompt Apps are not shown in the catalog. If you make a Prompt App public in its settings, its title, description, author name, and prompt become visible to anyone. All service providers are required to adhere to applicable data protection laws (e.g., GDPR).",
+          "We share data with: third-party AI providers (e.g., OpenAI) to process User Content when you run a prompt; Stripe and, where available, local payment providers for payment processing; OAuth providers (Google, GitHub, Yandex, and, where available, Apple) for authentication.\n\nGoogle receives macOS app usage data through Firebase Analytics. Google, Yandex, and X may receive website usage and ad measurement data as described in section 1.2.\n\nPrivate Prompt Apps are not shown in the catalog. If you make a Prompt App public in its settings, its title, description, author name, and prompt become visible to anyone. All service providers are required to adhere to applicable data protection laws (e.g., GDPR).",
       },
       {
         title: "7. International Transfers",
@@ -449,7 +482,7 @@ export const en = {
     metaTitle: "Promptix – Personal Data Processing Policy",
     metaDescription:
       "How Promptix processes personal data under Russian Federal Law 152-FZ: operator details, categories, purposes, and user rights.",
-    lastUpdated: "Last updated: September 2026",
+    lastUpdated: "Last updated: December 2026",
     intro:
       "This Personal Data Processing Policy (the “Policy”) defines the procedure for processing and protecting personal data of users of the Promptix application and the websites promptix.app and apps.promptix.app. The Policy is prepared in accordance with Federal Law No. 152-FZ “On Personal Data”.",
     sections: [
@@ -466,12 +499,20 @@ export const en = {
       {
         title: "3. Categories of personal data",
         content:
-          "The Operator may process: account data (e-mail address, name received from a sign-in provider); Prompt Apps created by the user (title, description, prompt text, optional fields; private by default); published Prompt Apps (the same fields plus the author name shown in the catalog after the user turns on publication in settings); Library saves; user content submitted for AI processing (text you select, type, or paste in the App, in Prompt-as-App windows, or in the browser — no run history is kept); payment metadata received from payment providers (Stripe and, where available, local payment providers); technical data (device type, OS version, interface language, truncated IP address, usage statistics, error logs, and cookies needed to keep you signed in).",
+          "The Operator may process: account data (e-mail address, name received from a sign-in provider); Prompt Apps created by the user (title, description, prompt text, optional fields; private by default); published Prompt Apps (the same fields plus the author name shown in the catalog after the user turns on publication in settings); Library saves; user content submitted for AI processing (text you select, type, or paste in the App, in Prompt-as-App windows, or in the browser); payment metadata received from payment providers (Stripe and, where available, local payment providers); technical data (device type, OS version, interface language, truncated IP address, usage statistics, error logs, and cookies for sign-in, analytics, and ad measurement).",
+      },
+      {
+        title: "3.1. Analytics in the macOS App",
+        ...macAnalytics,
+      },
+      {
+        title: "3.2. Website Analytics and Advertising",
+        content: websiteAnalytics,
       },
       {
         title: "4. Purposes of processing",
         content:
-          "Personal data is processed to: provide and maintain the Services; process user requests and return prompt results, including when a Prompt App is run in the browser; host the public catalog and display published Prompt Apps; manage the user’s Library; authenticate users and manage accounts; process payments and subscriptions; ensure security and prevent abuse; diagnose errors; and improve the Services.",
+          "Personal data is processed to: provide and maintain the Services; process user requests and return prompt results, including when a Prompt App is run in the browser; host the public catalog and display published Prompt Apps; manage the user’s Library; authenticate users and manage accounts; process payments and subscriptions; ensure security and prevent abuse; diagnose errors, analyze usage, measure ad performance on the website, and improve the Services.",
       },
       {
         title: "5. Legal grounds",
@@ -481,12 +522,13 @@ export const en = {
       {
         title: "6. Processing and storage",
         content:
-          "Personal data is processed using automated and non-automated means. No run history is kept: user content submitted to run a prompt is used to return a result and is not stored as a run log. Prompt Apps are stored in the user’s account and are private by default. A Prompt App appears in the public catalog only after the user turns on publication in its settings. If the account is deleted, all of the user’s Prompt Apps are unpublished. Logs and analytics are retained for up to 12 months unless a longer period is required for security or legal compliance. Account data is retained while the account is active and deleted upon request or account closure.",
+          "Personal data is processed using automated and non-automated means. The Operator processes requests to generate responses and does not keep a history of their contents. Prompt Apps are stored in the user’s account and are private by default. A Prompt App appears in the public catalog only after the user turns on publication in its settings. If the account is deleted, all of the user’s Prompt Apps are unpublished.\n\nPromptix logs are retained for up to 12 months unless a longer period is required for security or legal compliance.\n\nThe settings for each Google Analytics 4 (GA4) property determine how long individual events, including Firebase Analytics events, are retained. This period does not apply to standard aggregated reports.\n\nAccount data is retained while the account is active and deleted upon request or account closure.",
+        link: analyticsRetentionLink,
       },
       {
         title: "7. Third parties and transfers",
         content:
-          "Personal data may be disclosed to: AI providers (e.g., OpenAI) to process user content; Stripe and, where available, local payment providers for payment processing; privacy-focused analytics providers (e.g., Plausible); and OAuth providers (Google, GitHub, Yandex, and, where available, Apple) for authentication. Private Prompt Apps are not shown in the catalog. If the user makes a Prompt App public in its settings, it becomes visible to anyone. Data may be transferred outside the Russian Federation where necessary to provide the Services, subject to applicable safeguards.",
+          "Personal data may be disclosed to: AI providers (e.g., OpenAI) to process user content; Stripe and, where available, local payment providers for payment processing; and OAuth providers (Google, GitHub, Yandex, and, where available, Apple) for authentication.\n\nGoogle receives macOS app usage data through Firebase Analytics. Google, Yandex, and X may receive website usage and ad measurement data as described in section 3.2.\n\nPrivate Prompt Apps are not shown in the catalog. If the user makes a Prompt App public in its settings, it becomes visible to anyone. Data may be transferred outside the Russian Federation where necessary to provide the Services, subject to applicable safeguards.",
       },
       {
         title: "8. Data subject rights",

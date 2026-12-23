@@ -1584,47 +1584,44 @@ body {
 }
 
 .px-hero-fly {
-  position: absolute;
-  z-index: 8;
-  left: 0;
-  top: 0;
-  width: var(--fw);
-  height: var(--fh);
-  overflow: hidden;
-  pointer-events: none;
-  transform-origin: 0 0;
-  animation: px-hero-fly-to 480ms var(--ease-in-out) forwards;
+  position: relative;
+  display: grid;
+  place-items: center;
+  animation: px-hero-fly-to 480ms var(--ease-in-out);
 }
 
 @keyframes px-hero-fly-to {
   from {
-    border-radius: 8px;
-    transform: translate3d(var(--fx), var(--fy), 0) scale(1);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    transform: translate3d(var(--from-x), var(--from-y), 0);
   }
-
   to {
-    border-radius: 22.5%;
-    transform: translate3d(var(--tx), var(--ty), 0) scale(var(--sx), var(--sy));
-    box-shadow:
-      0 8px 18px rgba(0, 0, 0, 0.32),
-      0 2px 4px rgba(0, 0, 0, 0.18);
+    transform: translate3d(0, 0, 0);
   }
 }
 
-.px-hero-fly-face {
+/* Crop only the outgoing row. The icon keeps its native square viewport. */
+.px-hero-fly-row {
   position: absolute;
-  inset: 0;
+  width: var(--row-width);
+  height: var(--row-height);
   display: flex;
   flex-direction: column;
   justify-content: center;
-}
-
-.px-hero-fly-face--row {
   gap: 1px;
   padding: 6px 8px;
   background: rgba(36, 36, 38, 0.94);
-  animation: px-hero-fly-fade 480ms var(--ease-in-out) forwards;
+  animation: px-hero-fly-collapse 480ms var(--ease-in-out) forwards;
+}
+
+@keyframes px-hero-fly-collapse {
+  from {
+    clip-path: inset(0 round 8px);
+    opacity: 1;
+  }
+  to {
+    clip-path: inset(0 calc((100% - var(--px-hero-dock-icon)) / 2) round 8px);
+    opacity: 0;
+  }
 }
 
 .px-hero-fly-name {
@@ -1645,29 +1642,21 @@ body {
   white-space: nowrap;
 }
 
-.px-hero-fly-face--icon {
-  align-items: center;
-  background: #bf5af2;
-  opacity: 0;
-  animation: px-hero-fly-show 480ms var(--ease-in-out) forwards;
+.px-hero-fly-name,
+.px-hero-fly-model {
+  animation: px-hero-fly-fade 200ms ease forwards;
 }
 
-.px-hero-fly-face--icon svg {
-  width: 48%;
-  height: 48%;
-  color: #fff;
+.px-hero-fly .px-hero-dock-icon {
+  animation: px-hero-fly-show 480ms var(--ease-in-out);
 }
 
 @keyframes px-hero-fly-fade {
-  to {
-    opacity: 0;
-  }
+  to { opacity: 0; }
 }
 
 @keyframes px-hero-fly-show {
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
 }
 
 .px-hero-appwin {
@@ -2187,6 +2176,10 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .px-hero-fly-row {
+    display: none;
+  }
+
   .px-nav-menu,
   .px-lang-menu {
     transform: none;
@@ -2206,8 +2199,9 @@ body {
   .px-hero-mail,
   .px-hero-dock,
   .px-hero-fly,
-  .px-hero-fly-face--row,
-  .px-hero-fly-face--icon,
+  .px-hero-fly .px-hero-dock-icon,
+  .px-hero-fly-name,
+  .px-hero-fly-model,
   .px-hero-appwin,
   .px-hero-appwin-caret {
     transition: none;
